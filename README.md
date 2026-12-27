@@ -61,4 +61,4 @@ PC (PuTTY) → uart_rx → text_term → text_writer (+ font_rom) → framebuffe
 | Backspace | Xoá ký tự trước |
 | Ctrl+L | Xoá toàn màn hình |
 
-Video demo : 
+Video demo : https://drive.google.com/file/d/1k8ghiCcFEzeVaRH0XrdhbryTKlrEv0jB/view?usp=sharing
